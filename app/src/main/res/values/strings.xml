@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Colcore</string>
+    <string name="auth_title">Colcore</string>
+    <string name="auth_subtitle">Il tuo agente AI per task aziendali, Game Studio e Codex.</string>
+    <string name="auth_google_button">Accedi con Google</string>
+    <string name="auth_feature_tasks">Task aziendali intelligenti con sync cloud</string>
+    <string name="auth_feature_games">Crea e gioca subito a mini-giochi AI</string>
+    <string name="auth_feature_codex">Codex multi-linguaggio in tempo reale</string>
+    <string name="nav_agent">Agente</string>
+    <string name="nav_tasks">Task</string>
+    <string name="nav_games">Giochi</string>
+    <string name="nav_codex">Codex</string>
+    <string name="action_sign_out">Esci</string>
+    <string name="action_cancel">Annulla</string>
+    <string name="action_save">Salva</string>
+    <string name="action_delete">Elimina</string>
+    <string name="action_close">Chiudi</string>
+    <string name="action_copy">Copia</string>
+    <string name="action_share">Condividi</string>
+    <string name="action_play">Gioca ora</string>
+    <string name="action_generate">Genera</string>
+    <string name="cd_colcore_avatar">Avatar dell\'agente AI Colcore</string>
+    <string name="cd_auth_hero">Illustrazione centrale di comando Colcore</string>
+    <string name="cd_games_banner">Banner di Colcore Game Studio</string>
+    <string name="cd_profile">Profilo e impostazioni</string>
+    <string name="cd_send_message">Invia messaggio</string>
+    <string name="cd_clear_chat">Svuota conversazione</string>
+    <string name="cd_add_task">Nuovo task</string>
+    <string name="cd_generate_tasks">Genera task con AI</string>
+    <string name="cd_delete_item">Elimina elemento</string>
+    <string name="cd_edit_item">Modifica elemento</string>
+    <string name="cd_back">Torna indietro</string>
+</resources>

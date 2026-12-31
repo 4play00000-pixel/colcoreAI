@@ -1,0 +1,6 @@
+{
+  "name": "Colcore",
+  "description": "Agente AI aziendale per la gestione dei task, creazione di giochi interattivi e assistente di programmazione Codex.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
